@@ -34,11 +34,13 @@ p.overlayredus{
 	overflow-wrap: break-word;
 	white-space: pre-line;
 	  color: green;
+	  font-size: 100%;
 	  cursor: url(images/curseur3.png), auto;
 }
 
 p.overlayredus2{
 	overflow-wrap: break-word;
+	font-size: 85%;
 	white-space: pre-line;
 	  color: gold;
 	  	  cursor: url(images/curseur3.png), auto;
