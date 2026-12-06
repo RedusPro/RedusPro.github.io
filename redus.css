@@ -46,7 +46,14 @@ p.overlayredus2{
 	  	  cursor: url(images/curseur3.png), auto;
 }
 
-
+div.jap-intro {
+		overflow-wrap: break-word;
+	font-size: 150%;
+	white-space: pre-line;
+	  color: white;
+	  	  cursor: url(images/curseur3.png), auto;
+		      margin-left: 20%;
+}
 
 
 div.whitedoor {
