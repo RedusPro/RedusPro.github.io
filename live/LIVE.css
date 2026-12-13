@@ -21,7 +21,7 @@
 		:root {
 			filter: invert(100%);
 			--text: white;
-			--border: #5a7678;
+			--border: rgba(255, 82, 82, 0.56);
 			--accent: rgba(255, 255, 255, 0.5);
 			--bg: rgba(255, 255, 255, 0.2);
 			--gradient-bottom: rgba(211, 33, 131, 0.2);
@@ -205,4 +205,39 @@ a:hover, a:focus {
 }
 a:visited {
 	color: var(--accent);
+}
+
+
+
+
+
+
+#REDUSFOND{
+
+	 pointer-events: none;
+
+          margin: auto;
+    width: 1em;
+  height: 2em;
+  left: 20%;
+  right: 20%;
+  top: 20em;
+ 
+	opacity: 0.4;
+	 height: 10px;
+ width: 500px;
+		 
+}
+
+
+loader{
+
+
+}
+
+.hitbox {
+	max-height: 150px;
+		z-index:9999;
+ position: absolute;
+ 
 }
