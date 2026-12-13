@@ -1,0 +1,208 @@
+
+
+
+/* start light mode styling */
+	:root {
+		--text: darkslategrey;
+		--border: lightgrey;
+		--accent: teal;
+		--bg: #dce3e1;
+		--gradient-top: rgba(255, 255, 255, 0.8);
+		--gradient-bottom: rgb(240, 248, 255, .8);
+	}
+	header {
+		background: url(images/redus.webm);
+	}
+/* end light mode styling */
+
+
+/* start dark mode styling */
+	@media (prefers-color-scheme: dark) {
+		:root {
+			filter: invert(100%);
+			--text: white;
+			--border: #5a7678;
+			--accent: rgba(255, 255, 255, 0.5);
+			--bg: rgba(255, 255, 255, 0.2);
+			--gradient-bottom: rgba(211, 33, 131, 0.2);
+			--gradient-top: rgba(255, 255, 255, 0.1);
+			a:link { color: FF73A9; }
+		}
+		header {
+			background: url();
+		}
+	}
+/* end dark mode styling */
+
+
+* { 
+	box-sizing: border-box;
+	scrollbar-color:  var(--border) var(--gradient-bottom);
+}
+html {
+	overscroll-behavior: none;
+}
+body {
+	filter: invert(100%);
+	padding: 10px;
+	font-family: 'MS PGothic', sans-serif;
+	color: var(--text);
+
+	/* page background pattern */
+		background-image: url(images/redus.webp);
+			background-size: 100% auto;
+	background-position: top center;
+	background-attachment: fixed;
+		height: 100%;
+	background-image: linear-gradient(hsl(10,90,66), transparent 100%);
+	background-size: 100% 100%;
+	mix-blend-mode: normal;
+
+
+  background-repeat: no-repeat;
+background-size: cover;
+}
+
+
+.container {
+	max-width: 55rem;
+	margin: 5vw auto 12px auto;
+	border: 6px ridge var(--border);
+	outline: 3px solid var(--gradient-top);
+	outline-offset: 4px;
+	border-radius: 10px;
+	display: flex;
+	flex-wrap: wrap;
+	padding: 5px;
+	gap: 5px;
+
+	/* container background pattern */
+	background-color: var(--gradient-bottom, transparent 10%);
+	background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, var(--gradient-bottom) 9px ), repeating-linear-gradient( var(--bg), var(--bg));
+}
+/* these control the column widths */
+.small { flex: 1 1 9%; }
+.large { flex: 1 1 82%; }
+.full { flex: 1 1 100%; }
+.half { flex: 1 1 49%; }
+
+
+header {
+	background-size: cover;
+	background-position: center;
+	width: 100%;
+	height: 120px; /* change banner height here*/
+	border: 2px ridge var(--border);
+	border-radius: 5px;
+	position: relative;
+}
+header span {
+	font-size: 2.5rem;
+	position: absolute;
+	bottom: 0;
+	right: 10px;
+	margin: 10px;
+	font-weight: bold;
+	text-shadow: 1px 1px var(--text),
+		-1px 1px var(--text),
+		1px -1px var(--accent),
+		-1px -1px var(--accent);
+	color: var(--gradient-top);
+}
+
+
+nav {
+	border: 2px ridge var(--border);
+	border-radius: 5px;
+	padding: 5px;
+	background: linear-gradient(var(--gradient-top),var(--gradient-bottom));
+}
+nav div {
+	text-align: center;
+	font-size: 1.25rem;
+	margin: 5px 5px 10px 5px;
+}
+nav a {
+	display: block;
+	margin: 5px;
+	background: linear-gradient(to right,var(--bg),var(--gradient-bottom));
+	border-radius: 5px;
+	padding: 2px 7px;
+	text-decoration: none;
+}
+nav a:link, nav a:visited { 
+	color: var(--text);
+}
+nav a:hover, nav a:focus {
+	background: linear-gradient(to right,var(--bg), var(--gradient-bottom), var(--gradient-top));
+}
+
+/* optional button styling like in the preview */
+div.small > img {
+	display: block;
+	margin: 5px auto;
+	border:2px ridge var(--border);
+	border-radius: 5px;
+}
+
+div.bouton {
+		margin-top: 10%;
+			margin-left: 20%;
+		margin-bottom: 5%;
+}
+
+section {
+	border: 2px ridge var(--border);
+	border-radius: 5px;
+	background: linear-gradient(var(--gradient-top),var(--gradient-bottom));
+	padding: 5px;
+}
+
+
+footer {
+	text-align: center;
+	margin-bottom: 5vw;
+	font-size: 0.8rem;
+}
+footer a { 
+	text-decoration: none;
+}
+
+
+h1, h2, h3, h4, h5, h6, p  { 
+	margin: 5px;
+	line-height: 1.2;
+}
+h1 { 
+	font-size: 1.4rem;
+	letter-spacing: 2px;
+	font-weight: normal;
+	text-align: center;
+	border-bottom: 2px ridge var(--border);
+	padding-bottom: 5px;
+}
+h2 { 
+	font-size: 1.25rem;
+	font-weight: normal;
+	text-align: center;
+}
+h3 { 
+	font-size: 1.1rem;
+}
+h4 { 
+	font-size: 1rem;
+	color: var(--accent);
+	padding-left: 12px;
+}
+
+/* prevents overflow on smaller screens */
+img { max-width: 100%; }
+pre { overflow-x: auto; }
+
+
+a:hover, a:focus {
+	font-style: italic;
+}
+a:visited {
+	color: var(--accent);
+}
