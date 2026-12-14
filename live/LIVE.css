@@ -213,7 +213,7 @@ a:visited {
 
 
 #REDUSFOND{
-
+ position: absolute;
 	 pointer-events: none;
 
           margin: auto;
@@ -221,12 +221,13 @@ a:visited {
   height: 2em;
   left: 20%;
   right: 20%;
-  top: 20em;
+  top: 20%;
+  bottom: 60%;
  
 	opacity: 0.4;
 	 height: 10px;
  width: 500px;
-		 
+	max-width: 300px;	 
 }
 
 
