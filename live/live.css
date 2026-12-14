@@ -245,6 +245,60 @@ loader{
 
 
 
+
+
+
+
+
+
+
+
+
+#REDUSCAM{
+ position: absolute;
+	 pointer-events: none;
+
+          margin: auto;
+    width: 1em;
+  height: 2em;
+  left: 15%;
+  right: 30%;
+  top: 2%;
+  
+ 
+	opacity: 0.7;
+	 height: 10px;
+ width: 500px;
+	max-width: 200px;	 
+}
+
+
+loader{
+
+
+}
+
+.hitbox3 {
+	max-height: 150px;
+		z-index:9999;
+ position: absolute;
+ 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #REDUSBAS{
 position: relative;
 margin: auto;
