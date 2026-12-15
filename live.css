@@ -11,7 +11,7 @@
 		--gradient-bottom: rgb(240, 248, 255, .8);
 	}
 	header {
-		background: url(images/redus.webm);
+		background: url(imagesLive/redus.webm);
 	}
 /* end light mode styling */
 
@@ -49,7 +49,7 @@ body {
 	color: var(--text);
 
 	/* page background pattern */
-		background-image: url(images/redus.webp);
+		background-image: url(imagesLive/redus.webp);
 		  box-sizing: border-box;
 			background-size: 100% auto;
 	background-position: top center;
