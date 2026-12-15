@@ -50,6 +50,7 @@ body {
 
 	/* page background pattern */
 		background-image: url(images/redus.webp);
+		  box-sizing: border-box;
 			background-size: 100% auto;
 	background-position: top center;
 	background-attachment: fixed;
@@ -254,25 +255,75 @@ loader{
 
 
 
-#REDUSCAM{
- position: absolute;
-	 pointer-events: none;
-
-          margin: auto;
-    width: 1em;
-  height: 2em;
+#REDUSCAM {
+  position: absolute;
+  pointer-events: none;
   left: 15%;
   right: 30%;
   top: 2%;
-  
- 
-	opacity: 0.7;
-	 height: 10px;
- width: 500px;
-	max-width: 200px;	 
+  margin: auto;
+  width: 200px; /* Cleaned up your duplicate width/height rules */
+  opacity: 0.7;
+  z-index: 9999;
 }
 
 
+#imgCAM {
+  position: relative;
+  width: 200px;
+  height: 150px; 
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #7FFFD4; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+  background: #000;
+}
+
+#imgCAM img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+#imgCAM::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle, transparent 55%, rgba(0, 0, 0, 0.65) 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.10) 0px,
+      rgba(0, 0, 0, 0.10) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  pointer-events: none;
+}
+
+
+#imgCAM::after {
+  content: "● REC";
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  color: #ff3b30;
+  font-family: monospace;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px #000;
+  animation: camBlink 1.2s infinite;
+}
+
+@keyframes camBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+
+
+	
 loader{
 
 
@@ -288,12 +339,217 @@ loader{
 
 
 
+#soprano1 {
+  position: absolute;
+  pointer-events: none;
+  left: 60%;
+  right: 5%;
+  top: 60%;
+  margin: auto;
+  width: 200px; /* Cleaned up your duplicate width/height rules */
+  opacity: 0.7;
+  z-index: 9999;
+}
+#soprano2 {
+  position: absolute;
+  pointer-events: none;
+  left: 3%;
+  right: 80%;
+  top: 45%;
+  margin: auto;
+  width: 200px; /* Cleaned up your duplicate width/height rules */
+  opacity: 0.7;
+  z-index: 9999;
+}
+#soprano3 {
+  position: absolute;
+  pointer-events: none;
+  left: 2%;
+  right: 60%;
+  top: 62%;
+  margin: auto;
+  width: 200px; /* Cleaned up your duplicate width/height rules */
+  opacity: 0.7;
+  z-index: 9999;
+}
+
+
+
+
+#imgSoprano {
+  position: relative;
+  width: 200px;
+  height: 150px; 
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #9370DB; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+  background: #000;
+}
+
+#imgSoprano img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+#imgSoprano::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle, transparent 55%, rgba(0, 0, 0, 0.65) 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.05) 0px,
+      rgba(0, 0, 0, 0.05) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  pointer-events: none;
+}
+
+
+#imgSoprano::after {
+  content: "gif";
+  position: absolute;
+  bottom: 5px;
+  right: 10px;
+  color: #40E0D0;
+  font-family: monospace;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px #000;
+  animation: camBlink 3.5s infinite;
+}
 
 
 
 
 
 
+
+#REDUSregard {
+  position: absolute;
+  pointer-events: none;
+  
+  right: 10%;
+  top: 30%;
+  margin: auto;
+  width: 200px; /* Cleaned up your duplicate width/height rules */
+  opacity: 0.7;
+  z-index: 9999;
+}
+
+#imgCAM2 {
+  position: relative;
+  width: 180px;
+  height: 140px; 
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #F4A460; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+  background: #000;
+}
+
+#imgCAM2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+
+#imgCAM2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle, transparent 55%, rgba(0, 0, 0, 0.65) 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.25) 0px,
+      rgba(0, 0, 0, 0.25) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  pointer-events: none;
+}
+
+
+#imgCAM2::after {
+  content: "● REC 2020";
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  color: #BC8F8F;
+  font-family: monospace;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-shadow: 0 0 5px #000;
+  animation: camBlink 1.2s infinite;
+}
+
+
+@media (max-width: 768px) {
+  #REDUSCAM {
+    position: relative; /* Stops it from floating over text */
+    top: auto;
+    left: auto;
+    right: auto;
+    margin: 20px auto; /* Centers it nicely with space above and below */
+    display: block;
+  }
+  
+
+#soprano1 {
+  position: absolute;
+  pointer-events: none;
+  left: 50%;
+  right: 0%;
+  top: 70%;
+  margin: auto;
+  width: 200px; /* Cleaned up your duplicate width/height rules */
+  opacity: 0.7;
+  z-index: 9999;
+}
+#soprano2 {
+  position: absolute;
+  pointer-events: none;
+  left: 3%;
+  right: 60%;
+  top: 57%;
+  margin: auto;
+  width: 200px; /* Cleaned up your duplicate width/height rules */
+  opacity: 0.7;
+  z-index: 9999;
+}
+#soprano3 {
+  position: absolute;
+  pointer-events: none;
+  left: 3%;
+  right: 170%;
+  top: 38%;
+  margin: auto;
+  width: 200px; /* Cleaned up your duplicate width/height rules */
+  opacity: 0.7;
+  z-index: 9999;
+}
+#REDUSregard {
+  position: absolute;
+  pointer-events: none;
+  left: 50%;
+  right: 2%;
+  top: 85%;
+  margin: auto;
+  width: 200px; /* Cleaned up your duplicate width/height rules */
+  opacity: 0.7;
+  z-index: 9999;
+}
+}
 
 
 
