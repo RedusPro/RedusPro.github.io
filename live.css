@@ -12,6 +12,7 @@
 	}
 	header {
 		background: url(imagesLive/redus.webm);
+		
 	}
 /* end light mode styling */
 
@@ -44,7 +45,8 @@ html {
 	  overflow-x: hidden;
 }
 body {
-	
+	cursor: url(imagesLive/z4.png), auto;
+  
 	filter: invert(100%);
 	padding: 10px;
 	font-family: 'MS PGothic', sans-serif;
@@ -66,8 +68,19 @@ body {
 background-size: cover;
 }
 
+.clickable-text:hover {
+  cursor: url(imagesLive/z3.png), pointer;
+}
+
+a:hover,
+button:hover,
+.clickable-text:hover {
+  cursor: url(imagesLive/z5.png), pointer;
+}
+
 
 .container {
+	cursor: url(imagesLive/z3.png), pointer;
 	max-width: 55rem;
 	margin: 5vw auto 12px auto;
 	border: 6px ridge var(--border);
@@ -139,6 +152,7 @@ nav a {
 }
 nav a:link, nav a:visited { 
 	color: var(--text);
+	cursor: url(imagesLive/zz7.png), pointer;
 }
 nav a:hover, nav a:focus {
 	background: linear-gradient(to right,var(--bg), var(--gradient-bottom), var(--gradient-top));
@@ -150,12 +164,19 @@ div.small > img {
 	margin: 5px auto;
 	border:2px ridge var(--border);
 	border-radius: 5px;
+	
 }
 
 div.bouton {
 		margin-top: 10%;
 			margin-left: 20%;
 		margin-bottom: 5%;
+		
+		
+}
+
+div.bouton img {
+	cursor: url(images/curseur5.png), auto;
 }
 
 section {
