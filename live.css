@@ -36,6 +36,7 @@
 /* end dark mode styling */
 
 
+
 * { 
 	box-sizing: border-box;
 	scrollbar-color:  var(--border) var(--gradient-bottom);
@@ -67,6 +68,8 @@ body {
   background-repeat: no-repeat;
 background-size: cover;
 }
+
+
 
 .clickable-text:hover {
   cursor: url(imagesLive/z3.png), pointer;
