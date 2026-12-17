@@ -45,6 +45,13 @@ html {
 	overscroll-behavior: none;
 	  overflow-x: hidden;
 }
+
+@media (max-width: 768px) {
+  html {
+    zoom: 0.85;
+  }
+}
+
 body {
 	cursor: url(imagesLive/z4.png), auto;
   
@@ -85,6 +92,7 @@ button:hover,
 .container {
 	cursor: url(imagesLive/z3.png), pointer;
 	max-width: 55rem;
+	
 	margin: 5vw auto 12px auto;
 	border: 6px ridge var(--border);
 	outline: 3px solid var(--gradient-top);
