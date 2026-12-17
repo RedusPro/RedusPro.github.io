@@ -9,6 +9,7 @@
 		--bg: #dce3e1;
 		--gradient-top: rgba(255, 255, 255, 0.8);
 		--gradient-bottom: rgb(240, 248, 255, .8);
+		 color-scheme: only dark;
 	}
 	header {
 		background: url(imagesLive/redus.webm);
