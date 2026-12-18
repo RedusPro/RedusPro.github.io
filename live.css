@@ -1,7 +1,7 @@
 
 
 
-/* start light mode styling */
+
 	:root {
 		--text: darkslategrey;
 		--border: lightgrey;
@@ -15,10 +15,10 @@
 		background: url(imagesLive/redus.webm);
 		
 	}
-/* end light mode styling */
 
 
-/* start dark mode styling */
+
+
 	@media (prefers-color-scheme: dark) {
 		:root {
 			filter: invert(100%);
@@ -34,7 +34,7 @@
 			background: url();
 		}
 	}
-/* end dark mode styling */
+
 
 
 
@@ -61,7 +61,7 @@ body {
 	font-family: 'MS PGothic', sans-serif;
 	color: var(--text);
 
-	/* page background pattern */
+	
 		background-image: url(imagesLive/redus.webp);
 		  box-sizing: border-box;
 			background-size: 100% auto;
@@ -104,15 +104,15 @@ button:hover,
 	padding: 5px;
 	gap: 5px;
 
- width: calc(100% - 20px); /* Leaves 10px on each side for the 7px outline */
+ width: calc(100% - 20px); 
   max-width: 55rem;
   margin: 5vw auto 12px auto;
   
-	/* container background pattern */
+	
 	background-color: var(--gradient-bottom, transparent 10%);
 	background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, var(--gradient-bottom) 9px ), repeating-linear-gradient( var(--bg), var(--bg));
 }
-/* these control the column widths */
+
 .small { flex: 1 1 9%; }
 .large { flex: 1 1 82%; }
 .full { flex: 1 1 100%; }
@@ -123,7 +123,7 @@ header {
 	background-size: cover;
 	background-position: center;
 	width: 100%;
-	height: 120px; /* change banner height here*/
+	height: 120px; 
 	border: 2px ridge var(--border);
 	border-radius: 5px;
 	position: relative;
@@ -170,7 +170,7 @@ nav a:hover, nav a:focus {
 	background: linear-gradient(to right,var(--bg), var(--gradient-bottom), var(--gradient-top));
 }
 
-/* optional button styling like in the preview */
+
 div.small > img {
 	display: block;
 	margin: 5px auto;
@@ -187,9 +187,34 @@ div.bouton {
 		
 }
 
+div.bouton2 img {
+	cursor: url(images/curseur6.png), auto;
+}
+
+div.bouton2 {
+		margin-top: 10%;
+			margin-left: 35%;
+		margin-bottom: 5%;
+		
+		
+}
+
+div.bouton3 img {
+	cursor: url(images/devil.png), auto;
+}
+div.bouton3 {
+		margin-top: 10%;
+			margin-left: 10%;
+			margin-right: 15%;
+		margin-bottom: 5%;
+		
+		
+}
+
 div.bouton img {
 	cursor: url(images/curseur5.png), auto;
 }
+
 
 section {
 	border: 2px ridge var(--border);
@@ -235,7 +260,7 @@ h4 {
 	padding-left: 12px;
 }
 
-/* prevents overflow on smaller screens */
+
 img { max-width: 100%; }
 pre { overflow-x: auto; }
 
@@ -301,7 +326,7 @@ loader{
   right: 30%;
   top: 2%;
   margin: auto;
-  width: 200px; /* Cleaned up your duplicate width/height rules */
+  width: 200px; 
   opacity: 0.7;
   z-index: 9999;
 }
@@ -385,7 +410,7 @@ loader{
   right: 5%;
   top: 60%;
   margin: auto;
-  width: 200px; /* Cleaned up your duplicate width/height rules */
+  width: 200px; 
   opacity: 0.7;
   z-index: 9999;
 }
@@ -396,7 +421,7 @@ loader{
   right: 80%;
   top: 25%;
   margin: auto;
-  width: 200px; /* Cleaned up your duplicate width/height rules */
+  width: 200px; 
   opacity: 0.7;
   z-index: 9999;
 }
@@ -407,7 +432,7 @@ loader{
   right: 60%;
   top: 62%;
   margin: auto;
-  width: 200px; /* Cleaned up your duplicate width/height rules */
+  width: 200px; 
   opacity: 0.7;
   z-index: 9999;
 }
@@ -477,7 +502,7 @@ loader{
   right: 10%;
   top: 30%;
   margin: auto;
-  width: 200px; /* Cleaned up your duplicate width/height rules */
+  width: 200px; 
   opacity: 0.7;
   z-index: 9999;
 }
@@ -533,37 +558,37 @@ loader{
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 1300px) {
   #REDUSCAM {
-    position: relative; /* Stops it from floating over text */
+    position: relative;
     top: auto;
     left: auto;
     right: auto;
-    margin: 20px auto; /* Centers it nicely with space above and below */
+    margin: 20px auto; 
     display: block;
   }
-  
+
 
 #soprano1 {
   position: absolute;
   pointer-events: none;
   left: 50%;
   right: 0%;
-  top: 70%;
+  top: 9%;
   margin: auto;
-  width: 200px; /* Cleaned up your duplicate width/height rules */
-  opacity: 0.7;
+  width: 200px; 
+  opacity: 0.5;
   z-index: 9999;
 }
 #soprano2 {
   position: absolute;
   pointer-events: none;
   left: 3%;
-  right: 60%;
-  top: 57%;
+  
+  top: 60%;
   margin: auto;
-  width: 200px; /* Cleaned up your duplicate width/height rules */
-  opacity: 0.7;
+  width: 200px; 
+  opacity: 0.5;
   z-index: 9999;
 }
 #soprano3 {
@@ -571,10 +596,10 @@ loader{
   pointer-events: none;
   left: 3%;
   right: 170%;
-  top: 38%;
+  top: 7%;
   margin: auto;
-  width: 200px; /* Cleaned up your duplicate width/height rules */
-  opacity: 0.7;
+  width: 200px; 
+  opacity: 0.8;
   z-index: 9999;
 }
 #REDUSregard {
@@ -584,8 +609,8 @@ loader{
   right: 2%;
   top: 85%;
   margin: auto;
-  width: 200px; /* Cleaned up your duplicate width/height rules */
-  opacity: 0.7;
+  width: 200px;
+  opacity: 0.5;
   z-index: 9999;
 }
 }
