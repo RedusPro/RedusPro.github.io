@@ -26,7 +26,12 @@ body {
 *::-webkit-scrollbar-track { background: var(--line); }
 *::-webkit-scrollbar-thumb { background-color: var(--text); border: transparent; }
 
-img { max-width: 100% }
+img { max-width: 100%;
+	margin-top: 2.5%;
+	margin-bottom: 2.5%;
+	margin-left: %;
+	margin-right: 10%;
+}
 
 nav {
 	float: left;
@@ -204,7 +209,7 @@ footer a { color: var(--text); }
 
 .full { flex: 1 1 100%;}
 .half { flex: 1 1 calc(50% - 2em); }
-.third { flex: 1 1 calc(25px - 1em); }
+.third { flex: 1 1 calc(20% - 2em); }
 .twothird { flex: 1 1 calc(66% - 2em); }
 .quarter { flex: 1 1 calc(25% - 2em); }
 .threequarter { flex: 1 1 calc(75% - 2em); }
