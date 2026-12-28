@@ -3,16 +3,18 @@
 /* last updated: august 11, 2023 */
 
 :root {
-	--text: darkslategray;
-	--line: #696969;
+	--text: dark;
+	--line: red;
 	--accent: #191970;
-	--bg: #000000;
+	
 	--fill: whitesmoke;
 }
 
 body { 
 	color: var(--text);
-	font-family: verdana, sans-serif; 
+	font-family: 'MS PGothic', sans-serif;
+	background: url(images/eoe.gif);
+	background-size: cover;
 }
 
 * { 
@@ -26,11 +28,11 @@ body {
 *::-webkit-scrollbar-track { background: var(--line); }
 *::-webkit-scrollbar-thumb { background-color: var(--text); border: transparent; }
 
-img { max-width: 100%;
-	margin-top: 2.5%;
-	margin-bottom: 2.5%;
-	margin-left: %;
-	margin-right: 10%;
+img { max-width: 60%;
+	margin-top: 20%;
+	margin-bottom: 20%;
+	margin-left: 20%;
+	margin-right: 20%;
 }
 
 nav {
