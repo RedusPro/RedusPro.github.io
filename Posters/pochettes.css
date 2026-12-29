@@ -28,11 +28,8 @@ body {
 *::-webkit-scrollbar-track { background: var(--line); }
 *::-webkit-scrollbar-thumb { background-color: var(--text); border: transparent; }
 
-img { max-width: 60%;
-	margin-top: 20%;
-	margin-bottom: 20%;
-	margin-left: 20%;
-	margin-right: 20%;
+img { max-width: 80%;
+
 }
 
 nav {
@@ -216,7 +213,19 @@ footer a { color: var(--text); }
 .quarter { flex: 1 1 calc(25% - 2em); }
 .threequarter { flex: 1 1 calc(75% - 2em); }
 
-@media screen and (max-width: 800px){
+@media screen and (max-width: 1000px){
+
+
+img { min-width: 150%;
+
+}
+
+section {
+	
+	padding: 0.4em 0.4em;
+	
+}
+
 
 	nav, main, .stripe {
 		float: none;
@@ -259,7 +268,7 @@ footer a { color: var(--text); }
 		font-size: 1.5em;
 	}
 	
-	section { padding: 0 1em; }
+	
 	
 	.stripe { height: 30px; }
 	
