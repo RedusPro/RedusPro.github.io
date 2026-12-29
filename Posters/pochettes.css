@@ -132,7 +132,7 @@ a {
 
 p a:hover { 
 	color: var(--fill);
-	background-color: var(--accent);
+	background-color: red;
 }
 
 h6 { font-size: 1em; }
